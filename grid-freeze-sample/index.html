@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Essential JS 2 Grid - Freeze first/last columns and top rows</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.syncfusion.com/ej2/35.2.15/material3.css" rel="stylesheet" />
+  <script src="https://cdn.syncfusion.com/ej2/35.2.15/dist/ej2.min.js"></script>
+  <style>
+    body { font-family: sans-serif; margin: 16px; }
+    #note { margin-bottom: 12px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div id="note">
+    <b>Frozen first row(s)</b> via <code>frozenRows</code>, <b>frozen first column</b> via
+    <code>freeze: 'Left'</code>, <b>frozen last column</b> via <code>freeze: 'Right'</code>.
+    Last row is pinned with a footer aggregate row (the Grid has no <code>frozenRows</code> at the bottom).
+  </div>
+  <div id="Grid"></div>
+  <script src="index.js"></script>
+</body>
+</html>
